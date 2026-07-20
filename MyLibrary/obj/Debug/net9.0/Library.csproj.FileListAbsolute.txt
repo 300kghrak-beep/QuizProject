@@ -1,0 +1,11 @@
+C:\CSHARPPROJ\MyLibrary\MyLibrary\bin\Debug\net9.0\Library.deps.json
+C:\CSHARPPROJ\MyLibrary\MyLibrary\bin\Debug\net9.0\Library.dll
+C:\CSHARPPROJ\MyLibrary\MyLibrary\bin\Debug\net9.0\Library.pdb
+C:\CSHARPPROJ\MyLibrary\MyLibrary\obj\Debug\net9.0\Library.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSHARPPROJ\MyLibrary\MyLibrary\obj\Debug\net9.0\Library.AssemblyInfoInputs.cache
+C:\CSHARPPROJ\MyLibrary\MyLibrary\obj\Debug\net9.0\Library.AssemblyInfo.cs
+C:\CSHARPPROJ\MyLibrary\MyLibrary\obj\Debug\net9.0\Library.csproj.CoreCompileInputs.cache
+C:\CSHARPPROJ\MyLibrary\MyLibrary\obj\Debug\net9.0\Library.dll
+C:\CSHARPPROJ\MyLibrary\MyLibrary\obj\Debug\net9.0\refint\Library.dll
+C:\CSHARPPROJ\MyLibrary\MyLibrary\obj\Debug\net9.0\Library.pdb
+C:\CSHARPPROJ\MyLibrary\MyLibrary\obj\Debug\net9.0\ref\Library.dll

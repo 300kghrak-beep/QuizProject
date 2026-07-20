@@ -1,0 +1,17 @@
+C:\CSHARPPROJ\MyLibrary\Player\bin\Debug\net9.0\Player.deps.json
+C:\CSHARPPROJ\MyLibrary\Player\bin\Debug\net9.0\Player.dll
+C:\CSHARPPROJ\MyLibrary\Player\bin\Debug\net9.0\Player.pdb
+C:\CSHARPPROJ\MyLibrary\Player\bin\Debug\net9.0\Admin.dll
+C:\CSHARPPROJ\MyLibrary\Player\bin\Debug\net9.0\Library.dll
+C:\CSHARPPROJ\MyLibrary\Player\bin\Debug\net9.0\Admin.pdb
+C:\CSHARPPROJ\MyLibrary\Player\bin\Debug\net9.0\Library.pdb
+C:\CSHARPPROJ\MyLibrary\Player\obj\Debug\net9.0\Player.csproj.AssemblyReference.cache
+C:\CSHARPPROJ\MyLibrary\Player\obj\Debug\net9.0\Player.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSHARPPROJ\MyLibrary\Player\obj\Debug\net9.0\Player.AssemblyInfoInputs.cache
+C:\CSHARPPROJ\MyLibrary\Player\obj\Debug\net9.0\Player.AssemblyInfo.cs
+C:\CSHARPPROJ\MyLibrary\Player\obj\Debug\net9.0\Player.csproj.CoreCompileInputs.cache
+C:\CSHARPPROJ\MyLibrary\Player\obj\Debug\net9.0\Player.csproj.Up2Date
+C:\CSHARPPROJ\MyLibrary\Player\obj\Debug\net9.0\Player.dll
+C:\CSHARPPROJ\MyLibrary\Player\obj\Debug\net9.0\refint\Player.dll
+C:\CSHARPPROJ\MyLibrary\Player\obj\Debug\net9.0\Player.pdb
+C:\CSHARPPROJ\MyLibrary\Player\obj\Debug\net9.0\ref\Player.dll

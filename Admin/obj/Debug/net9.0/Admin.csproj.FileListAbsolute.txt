@@ -1,0 +1,15 @@
+C:\CSHARPPROJ\MyLibrary\Admin\bin\Debug\net9.0\Admin.deps.json
+C:\CSHARPPROJ\MyLibrary\Admin\bin\Debug\net9.0\Admin.dll
+C:\CSHARPPROJ\MyLibrary\Admin\bin\Debug\net9.0\Admin.pdb
+C:\CSHARPPROJ\MyLibrary\Admin\bin\Debug\net9.0\Library.dll
+C:\CSHARPPROJ\MyLibrary\Admin\bin\Debug\net9.0\Library.pdb
+C:\CSHARPPROJ\MyLibrary\Admin\obj\Debug\net9.0\Admin.csproj.AssemblyReference.cache
+C:\CSHARPPROJ\MyLibrary\Admin\obj\Debug\net9.0\Admin.GeneratedMSBuildEditorConfig.editorconfig
+C:\CSHARPPROJ\MyLibrary\Admin\obj\Debug\net9.0\Admin.AssemblyInfoInputs.cache
+C:\CSHARPPROJ\MyLibrary\Admin\obj\Debug\net9.0\Admin.AssemblyInfo.cs
+C:\CSHARPPROJ\MyLibrary\Admin\obj\Debug\net9.0\Admin.csproj.CoreCompileInputs.cache
+C:\CSHARPPROJ\MyLibrary\Admin\obj\Debug\net9.0\Admin.csproj.Up2Date
+C:\CSHARPPROJ\MyLibrary\Admin\obj\Debug\net9.0\Admin.dll
+C:\CSHARPPROJ\MyLibrary\Admin\obj\Debug\net9.0\refint\Admin.dll
+C:\CSHARPPROJ\MyLibrary\Admin\obj\Debug\net9.0\Admin.pdb
+C:\CSHARPPROJ\MyLibrary\Admin\obj\Debug\net9.0\ref\Admin.dll
